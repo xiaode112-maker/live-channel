@@ -37,7 +37,7 @@ https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 http://php.jdshipin.com/TVOD/iptv.php?id=rthk32
 #EXTINF:-1 tvg-id="ViuTV.hk" group-title="香港",ViuTV 99
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
-#EXTINF:-1 tvg-id="AXNAsia.sg" group-title="香港",AXN 亞洲台
+#EXTINF:-1 tvg-id="AXNAsia.sg" group-title="香港",AXN 亞洲台（2026-12-03 失效）
 http://125.227.210.55:4050/VideoInput/play.ts
 #EXTINF:-1 tvg-id="PTS.tw" group-title="台灣",公視 PTS 主台
 https://www.youtube.com/watch?v=C6gYqSHLRw4
@@ -52,12 +52,12 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="SJTV.tw" group-title="台灣",信吉電視台 SJTV（2026-11-13 失效）
 http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="TTVNews.tw" group-title="台灣",台視新聞 TTV News
-https://live.wcetv.com/hls/master-ttvnews.m3u8
-#EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" group-title="台灣衛星",HBO Asia 台灣
+https://www.youtube.com/watch?v=9iRAqBMakXY
+#EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" group-title="台灣衛星",HBO Asia 台灣（2026-12-03 失效）
 http://125.227.210.55:1003/VideoInput/play.ts
-#EXTINF:-1 tvg-id="CinemaxAsia.sg" group-title="台灣衛星",Cinemax Asia
+#EXTINF:-1 tvg-id="CinemaxAsia.sg" group-title="台灣衛星",Cinemax Asia（2026-12-03 失效）
 http://125.227.210.55:1001/VideoInput/play.ts
-#EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw" group-title="台灣衛星",Discovery Asia 台灣
+#EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw" group-title="台灣衛星",Discovery Asia 台灣（2026-12-03 失效）
 http://125.227.210.55:1004/VideoInput/play.ts
 #EXTINF:-1 tvg-id="NBC.us" group-title="美國",NBC Bay Area KNTV 舊金山灣區
 http://50.229.129.155/0.ts
@@ -259,7 +259,7 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 #EXTINF:-1 tvg-id="Revry.us" group-title="同志",Revry
 https://99d8b4b6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1JldnJ5X0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimaxAsia.sg" group-title="卡通",Animax
-http://125.227.210.55:3056/VideoInput/play.ts
+https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
 #EXTINF:-1 tvg-id="TVTokyo.jp" group-title="日本",TV Tokyo
 #EXTVLCOPT:http-referrer=https://mov3.co/
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
