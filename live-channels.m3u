@@ -41,20 +41,20 @@ http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 http://125.227.210.55:4050/VideoInput/play.ts
 #EXTINF:-1 tvg-id="PTS.tw" group-title="台灣",公視 PTS 主台
 https://www.youtube.com/watch?v=C6gYqSHLRw4
-#EXTINF:-1 tvg-id="PTS3.tw" group-title="台灣",小公視 PTS XS（2026-11-13 失效）
-http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="TaiwanIndigenousTV.tw" group-title="台灣",原住民族電視台 TITV
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-id="EBCForeignMovie.tw" group-title="台灣",東森洋片台（2026-11-13 失效）
-http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="TVBSAsia.tw" group-title="台灣",TVBS-Asia 歡樂台
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-id="SJTV.tw" group-title="台灣",信吉電視台 SJTV（2026-11-13 失效）
-http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="TTVNews.tw" group-title="台灣",台視新聞 TTV News
 https://www.youtube.com/watch?v=9iRAqBMakXY
 #EXTINF:-1 tvg-id="TTV.tw" group-title="台灣",台視主頻
 https://www.youtube.com/watch?v=uDqQo8a7Xmk
+#EXTINF:-1 tvg-id="BeautifulLifeTV.tw" group-title="台灣",人間衛視
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="HakkaTV.tw" group-title="台灣",客家電視台
+https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+#EXTINF:-1 tvg-id="DaliTV.tw" group-title="台灣",大立電視台
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" group-title="台灣衛星",HBO Asia 台灣（2026-12-03 失效）
 http://125.227.210.55:1003/VideoInput/play.ts
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" group-title="台灣衛星",Cinemax Asia（2026-12-03 失效）
@@ -65,8 +65,10 @@ http://125.227.210.55:1004/VideoInput/play.ts
 http://50.229.129.155/0.ts
 #EXTINF:-1 tvg-id="NBC.us@WKYC" group-title="美國",NBC WKYC 克利夫蘭
 https://video.tegnaone.com/wkyc/live/v1/manifest/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WKYC-Production/d39cf8a9-40a6-4cba-85f7-6c9d633843b3/2.m3u8
-#EXTINF:-1 tvg-id="NBC.us@KNSD" group-title="美國",NBC 7 San Diego 聖地牙哥
-https://nbculocallive.akamaized.net/hls/live/2037098/sandiego/stream1/master.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WJAR" group-title="美國",NBC WJAR 普羅維登斯
+https://pubads.g.doubleclick.net/ssai/event/kpannrCBQ5KwdV3Hag3Wog/master.m3u8
+#EXTINF:-1 tvg-id="NBC.us@WMGT" group-title="美國",NBC WMGT 梅肯
+https://townnews.g-mana.live/media/e6909128-cd42-4690-8340-4b8a49455666/main.m3u8
 #EXTINF:-1 tvg-id="NBC.us@KRIS" group-title="美國",NBC KRIS-TV 科珀斯克里斯蒂
 https://content.uplynk.com/channel/e72660594b7a4182982af1690609683d.m3u8
 #EXTINF:-1 tvg-id="NBC.us@KSHB" group-title="美國",NBC 堪薩斯城 KSHB
@@ -117,8 +119,6 @@ https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_ch
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxSoul.us" group-title="美國",FOX Soul
 https://foxsoul-vizio.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="美國",FX（2026-11-13 失效）
-https://tvsen7.aynascope.net/fx/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="卡通",Cartoon Network 美國東岸
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="卡通",Cartoon Network 美國東岸 2（2026-12-04 失效）
@@ -170,12 +170,16 @@ http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 #EXTINF:-1 group-title="美國",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="TNT.us" group-title="美國",TNT 美國東岸
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 tvg-id="TBS.us" group-title="美國",TBS 美國東岸
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 tvg-id="Bravo.us" group-title="美國",Bravo
+http://41.205.93.154/BRAVO/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.us" group-title="美國",Comedy Central
+https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
 #EXTINF:-1 group-title="美國",Showtime Family Zone
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-#EXTINF:-1 group-title="美國",HBO 美國主台（2026-11-13 失效）
-http://tvsen7.aynascope.net/hbo/index.m3u8
-#EXTINF:-1 group-title="美國",BBC America（2026-11-13 失效）
-http://23.239.31.26:8989/bbcamerica/index.m3u8
 #EXTINF:-1 group-title="美國",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1 group-title="美國",VICE TV
@@ -184,25 +188,14 @@ http://23.237.104.106:8080/USA_VICETV/index.m3u8
 http://181.78.197.59:8000/play/a07s/index.m3u8
 #EXTINF:-1 group-title="亞洲",Warner TV 亞洲
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
-#EXTINF:-1 tvg-id="ROCKEntertainment.sg" group-title="亞洲",ROCK Entertainment（2026-11-27 失效）
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/rockent/index.m3u8
-#EXTINF:-1 group-title="拉美",TNT Series 拉美（2026-11-13 失效）
-http://168.196.127.137:6001/play/a095/index.m3u8
-#EXTINF:-1 group-title="美國",A&E（2026-11-13 失效）
-http://23.239.31.26:8989/aande/index.m3u8
 #EXTINF:-1 group-title="美國",ION TV
 http://23.237.104.106:8080/USA_ION/index.m3u8
 #EXTINF:-1 group-title="美國",We TV
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
-#EXTINF:-1 group-title="美國",truTV（2026-11-27 失效）
-http://23.237.104.106:8080/USA_TRUTV/index.m3u8
 #EXTINF:-1 group-title="捷克",Warner TV 捷克
 http://88.212.15.50/live/warner_tv/index.m3u8
 #EXTINF:-1 group-title="音樂",MTV 美國主台
 http://23.237.104.106:8080/USA_MTV/index.m3u8
-#EXTINF:-1 group-title="音樂",MTV2（2026-11-13 失效）
-http://198.58.104.90:8989/mtv2/index.m3u8
 #EXTINF:-1 group-title="音樂",MTV Live
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 group-title="音樂",CMT
