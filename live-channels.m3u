@@ -49,12 +49,6 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 https://www.youtube.com/watch?v=9iRAqBMakXY
 #EXTINF:-1 tvg-id="TTV.tw" group-title="台灣",台視主頻
 https://www.youtube.com/watch?v=uDqQo8a7Xmk
-#EXTINF:-1 tvg-id="BeautifulLifeTV.tw" group-title="台灣",人間衛視
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-#EXTINF:-1 tvg-id="HakkaTV.tw" group-title="台灣",客家電視台
-https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="DaliTV.tw" group-title="台灣",大立電視台
-http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" group-title="台灣衛星",HBO Asia 台灣（2026-12-03 失效）
 http://125.227.210.55:1003/VideoInput/play.ts
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" group-title="台灣衛星",Cinemax Asia（2026-12-03 失效）
