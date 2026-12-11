@@ -9,8 +9,8 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 https://www.youtube.com/watch?v=9iRAqBMakXY
 #EXTINF:-1 tvg-id="TTV.tw" group-title="台灣",台視主頻
 https://www.youtube.com/watch?v=uDqQo8a7Xmk
-#EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" group-title="台灣衛星",HBO Asia 台灣（2026-12-03 失效）
-http://125.227.210.55:1003/VideoInput/play.ts
+#EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" group-title="台灣衛星",HBO Asia（越南字幕）
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" group-title="台灣衛星",Cinemax Asia（2026-12-03 失效）
 http://125.227.210.55:1001/VideoInput/play.ts
 #EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw" group-title="台灣衛星",Discovery Asia 台灣（2026-12-03 失效）
@@ -75,15 +75,15 @@ https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 https://foxsoul-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="卡通",Cartoon Network 美國東岸
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
-#EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="卡通",Cartoon Network 美國東岸 2（2026-12-04 失效）
-https://directv-iptv-player.vercel.app/api/stream?url=http%3A%2F%2F212.5.144.156%3A8080%2Fcartoon%2Findex.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.us" group-title="卡通",Nickelodeon 美國東岸
+#EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="卡通",Cartoon Network 美國東岸 2
+http://212.5.144.156:8080/cartoon/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.us" group-title="卡通",Nickelodeon 美國東岸（2026-12-11 失效）
 #EXTVLCOPT:http-referrer=https://tvnow.st
 https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8
 #EXTINF:-1 tvg-id="Boomerang.us" group-title="卡通",Boomerang 美國
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
-#EXTINF:-1 tvg-id="DisneyJunior.us" group-title="卡通",Disney Junior 美國東岸（2026-12-04 失效）
-https://directv-iptv-player.vercel.app/api/stream?url=http%3A%2F%2F212.5.144.156%3A8080%2Fdisneyjr%2Ftracks-v1a1%2Fmono.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.us" group-title="卡通",Disney Junior 美國東岸
+http://212.5.144.156/disneyjr/index.m3u8
 #EXTINF:-1 group-title="美國",SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 group-title="波蘭",HBO 2 波蘭
@@ -148,7 +148,7 @@ http://s7.merlive.am/Mezzo/index.m3u8
 https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
 #EXTINF:-1 group-title="音樂",Trace Latina
 https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8
-#EXTINF:-1 group-title="音樂",AXS TV
+#EXTINF:-1 group-title="音樂",AXS TV（2026-12-11 失效）
 https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" group-title="體育",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
@@ -158,13 +158,13 @@ http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us" group-title="體育",FS1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:-1 tvg-id="NFLNetwork.us" group-title="體育",NFL Network
+#EXTINF:-1 tvg-id="NFLNetwork.us" group-title="體育",NFL Network（2026-12-11 失效）
 https://tvsen6.aynaott.com/nfl/index.m3u8
 #EXTINF:-1 tvg-id="NBATV.us" group-title="體育",NBA TV
 https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="GolfChannel.us" group-title="體育",Golf Channel
+#EXTINF:-1 tvg-id="GolfChannel.us" group-title="體育",Golf Channel（2026-12-11 失效）
 https://tvsen6.aynaott.com/golfchannel/index.m3u8
-#EXTINF:-1 tvg-id="beINSportsUSA.us" group-title="體育",beIN Sports USA
+#EXTINF:-1 tvg-id="beINSportsUSA.us" group-title="體育",beIN Sports USA（2026-12-11 失效）
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 #EXTINF:-1 tvg-id="CBSSportsHQ.us" group-title="體育",CBS Sports HQ
 https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
