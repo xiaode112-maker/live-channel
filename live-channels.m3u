@@ -51,8 +51,8 @@ https://www.youtube.com/watch?v=9iRAqBMakXY
 https://www.youtube.com/watch?v=uDqQo8a7Xmk
 #EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" group-title="台灣衛星",HBO Asia（越南字幕）
 http://antm.dynu.net:14285/rtp/232.84.1.19:8088
-#EXTINF:-1 tvg-id="CinemaxAsia.sg" group-title="台灣衛星",Cinemax Asia（2026-12-03 失效）
-http://125.227.210.55:1001/VideoInput/play.ts
+#EXTINF:-1 tvg-id="CinemaxAsia.sg" group-title="台灣衛星",Cinemax Asia（越南字幕）
+http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 #EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw" group-title="台灣衛星",Discovery Asia 台灣（2026-12-03 失效）
 http://125.227.210.55:1004/VideoInput/play.ts
 #EXTINF:-1 tvg-id="NBC.us" group-title="美國",NBC Bay Area KNTV 舊金山灣區
