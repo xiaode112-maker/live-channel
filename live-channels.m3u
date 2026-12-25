@@ -104,14 +104,13 @@ https://foxsoul-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="卡通",Cartoon Network 美國東岸
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" group-title="卡通",Cartoon Network 美國東岸 2
-http://212.5.144.156:8080/cartoon/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.us" group-title="卡通",Nickelodeon 美國東岸（2026-12-11 失效）
-#EXTVLCOPT:http-referrer=https://tvnow.st
-https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.us" group-title="卡通",Nickelodeon 美國東岸
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 #EXTINF:-1 tvg-id="Boomerang.us" group-title="卡通",Boomerang 美國
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.us" group-title="卡通",Disney Junior 美國東岸
-http://212.5.144.156/disneyjr/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
 #EXTINF:-1 tvg-id="Pop.uk" group-title="卡通",英國 Pop 卡通台
 https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="TinyPop.uk" group-title="卡通",英國 Tiny Pop 幼兒卡通台
@@ -167,7 +166,7 @@ http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1 group-title="美國",VICE TV
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 group-title="拉美",Warner Channel 拉美
-http://181.78.197.59:8000/play/a07s/index.m3u8
+http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 group-title="亞洲",Warner TV 亞洲
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 #EXTINF:-1 group-title="美國",ION TV
@@ -184,8 +183,8 @@ http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 http://23.237.104.106:8080/USA_CMT/index.m3u8
 #EXTINF:-1 group-title="音樂",Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
-#EXTINF:-1 group-title="音樂",Mezzo Live（2026-12-04 失效）
-http://s7.merlive.am/Mezzo/index.m3u8
+#EXTINF:-1 group-title="音樂",Mezzo Live
+http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 #EXTINF:-1 group-title="音樂",Trace Urban
 https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
 #EXTINF:-1 group-title="音樂",Trace Latina
@@ -202,14 +201,14 @@ http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us" group-title="體育",FS1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:-1 tvg-id="NFLNetwork.us" group-title="體育",NFL Network（2026-12-11 失效）
-https://tvsen6.aynaott.com/nfl/index.m3u8
+#EXTINF:-1 tvg-id="NFLNetwork.us" group-title="體育",NFL Network
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="NBATV.us" group-title="體育",NBA TV
 https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="GolfChannel.us" group-title="體育",Golf Channel（2026-12-11 失效）
 https://tvsen6.aynaott.com/golfchannel/index.m3u8
-#EXTINF:-1 tvg-id="beINSportsUSA.us" group-title="體育",beIN Sports USA（2026-12-11 失效）
-https://tvsen6.aynaott.com/beinsports/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsUSA.us" group-title="體育",beIN Sports USA
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
 #EXTINF:-1 tvg-id="CBSSportsHQ.us" group-title="體育",CBS Sports HQ
 https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
 #EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" group-title="體育",CBS Sports Golazo Network
